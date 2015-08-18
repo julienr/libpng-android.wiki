@@ -75,6 +75,7 @@ void png_asset_read(png_structp png_ptr, png_bytep data, png_size_t length) {
   CHECK_GT(AAsset_read(asset, data, length), 0) << "Reading past end-of-file";
 }
 
+// Adapter from http://en.wikibooks.org/wiki/OpenGL_Programming/Intermediate/Textures
 ImageData* FromAssetPNGFile(AAssetManager* mgr, const string& fname) {
   asset = AAssetManager_open(mgr, fname.c_str(), AASSET_MODE_STREAMING);
   if (!asset) {
