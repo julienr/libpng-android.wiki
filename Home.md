@@ -7,3 +7,5 @@ This is the libpng-android wiki. Since this is just a port of libpng for Android
 Here are some android-specific examples and tips :
 
 [[Loading a PNG from android assets|AndroidAssets]]
+
+[[Writing a PNG using the simplified API]]
