@@ -1,5 +1,6 @@
 This is an example of using libpng 1.6's simplified API to write an image. In this case, the source image comes from an OpenGL FBO which is in rgb565 format, so we first unpack rgb565 to uint8.
-```
+
+```cpp
 bool WritePNG(const std::string& filename, int width, int height, const uint16_t* rgb565) {
     png_image img;
     memset(&img, 0, sizeof(img));
